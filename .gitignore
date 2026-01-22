@@ -1,0 +1,40 @@
+# 依赖
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 构建输出
+dist/
+build/
+
+# 数据库
+*.db
+*.db-shm
+*.db-wal
+
+# 配置文件（包含敏感信息）
+backend/config/default.yaml
+
+# 环境变量
+.env
+.env.local
+
+# 日志
+logs/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+tmp/
+temp/

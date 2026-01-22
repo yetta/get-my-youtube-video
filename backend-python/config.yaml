@@ -1,0 +1,26 @@
+channels:
+- id: UCcefcZRL2oaA_uBNeo5UOWg
+  name: Y Combinator
+database:
+  path: ./data/videos.db
+llm:
+  minimax:
+    api_key: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJHcm91cE5hbWUiOiJ5ZXR0YSIsIlVzZXJOYW1lIjoieWV0dGEiLCJBY2NvdW50IjoiIiwiU3ViamVjdElEIjoiMTk5OTEzNzI4MjE3MDI5NDY2NyIsIlBob25lIjoiMTg1MTYwMzE3OTYiLCJHcm91cElEIjoiMTk5OTEzNzI4MjE2MTkwNjA1OSIsIlBhZ2VOYW1lIjoiIiwiTWFpbCI6IiIsIkNyZWF0ZVRpbWUiOiIyMDI1LTEyLTEyIDE0OjMwOjQxIiwiVG9rZW5UeXBlIjoxLCJpc3MiOiJtaW5pbWF4In0.Y2QHhKmE40pgKL6H3NHwf9-XHTMat7TzzSpccUszldpneSuUzbG20hiIYucXYq-vqAZ3EGRKs-K1rohgSkceOQbpnKL61V0RGakfVBHYpf4L9vBpY3w5n94UgQ6xjGRKsw3xGRtpdeOYGPWN8jqmSSBGaqr2QnkG4h0FfqbEMxl50cVcnpPFT7_kFanWLz939aRJ97-cR81vTFddC04-RTjBMc9SWmXQk-UpbuYeLlWxJYFhZ_jHJBxyp0iwH_QGVfx0EaSx1H5z8ENDpYbnlt_CywrL0bgREsQTg-fAHEfg6F8oylAynn-J0jVAsxXfq_wzWzE63dYnx11hE5X1sA
+    group_id: '1999137282161906059'
+    model: abab6.5s-chat
+  provider: kimi
+  zhipu:
+    api_key: 287dbc5e97484318a62458aff4b42594.836JZnlo4QMvdEcL
+    model: glm-4-flash
+  kimi:
+    api_key: 'sk-9NJTgjjeIegMegtRB3TkyqC4dO9jTydjnMXSIxaISZKk2mGW'
+    model: moonshot-v1-128k
+obsidian:
+  vault_path: /Users/xuye/Documents/NoteBook/ObsidianVault/Videos/YouToBe
+scheduler:
+  cron_hour: 8
+  cron_minute: 0
+  enabled: false
+server:
+  host: 0.0.0.0
+  port: 8000
